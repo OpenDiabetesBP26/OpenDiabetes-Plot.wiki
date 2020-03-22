@@ -45,10 +45,28 @@ The chart is a wrapper object that includes the DataManager and decides which di
 It also implements responsive and interactive features to the `<svg>` element.
 Zooming in on the `<svg>` element causes the time range to be changed and the DataManager to update and display the new data.
 
-## BarBolusCarbs
-## BarGlucose
-## LineBasal
 ## PointGlucose
+Component that creates the glucose points
+
+
+## BarGlucose
+Component that creates the glucose bar elements
+
+## LineBasal
+Creates the line basal component
+
+## BarBasal
+Creates the bar basal component
+
+## BarBolusCarbs
+Creates the bar component for bolus and carbs
+
 ## Statistics
+Component for time in range statistics
+
 ## PercentileDay
+Component for intraday statistics
+
 ## TimeAxis
+Creates time axis and background
+Automatically adapts display to time range and screen width
